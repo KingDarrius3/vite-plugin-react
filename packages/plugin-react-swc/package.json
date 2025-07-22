@@ -40,11 +40,11 @@
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^22.15.30",
     "@vitejs/react-common": "workspace:*",
-    "esbuild": "^0.25.5",
+    "esbuild": "^0.25.6",
     "fs-extra": "^11.3.0",
     "picocolors": "^1.1.1",
     "prettier": "^3.0.3",
     "typescript": "^5.8.3",
-    "vite": "^6.3.3"
+    "vite": "^6.3.4"
   }
 }
