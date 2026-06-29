@@ -50,8 +50,8 @@
     "tsx": "^4.19.4",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.33.1",
-    "vite": "^6.3.3",
-    "vitest": "^3.2.2"
+    "vite": "^6.4.3",
+    "vitest": "^3.2.6"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm exec lint-staged --concurrent false"
